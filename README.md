@@ -9,4 +9,4 @@ It's a single, self-contained `index.html` (no build step). It covers bookable s
 
 Netlify serves the repo root as is (see `netlify.toml`). Connect this repo in Netlify (Site configuration → Build & deploy → Link repository) and every push to `main` redeploys.
 
-The previous Next.js site is kept at the tag `nextjs-portfolio-may-2026`.
+The previous Next.js site is in the git history at commit `04a51c7`.
