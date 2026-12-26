@@ -111,7 +111,7 @@ header.top.solid{background:rgba(11,12,22,.82);backdrop-filter:blur(14px);-webki
         <a class="btn btn-o" href="#wall">Walk the stage wall</a>
       </div>
       <div class="stats">
-        <div><b>14</b><span>stages since Aug 2026</span></div>
+        <div><b>13</b><span>stages since Aug 2026</span></div>
         <div><b>30+</b><span>voice agents in production</span></div>
         <div><b>10 yrs</b><span>in conversational &amp; agentic AI</span></div>
       </div>
@@ -154,7 +154,7 @@ header.top.solid{background:rgba(11,12,22,.82);backdrop-filter:blur(14px);-webki
     <div class="wrap wall-head">
       <div>
         <p class="kicker">The stage wall</p>
-        <h2 class="big">14 stages since August.</h2>
+        <h2 class="big">13 stages since August.</h2>
       </div>
       <p>Scroll to turn the wall, or drag it. Every photo is from a room I spoke in, from Google offices to college auditoriums.</p>
     </div>
@@ -169,7 +169,7 @@ header.top.solid{background:rgba(11,12,22,.82);backdrop-filter:blur(14px);-webki
         <figure class="slab"><img src="img/ashoka.webp" alt="Akshay at the podium at Ashoka University" loading="lazy" style="object-position:50% 40%"><figcaption><b>Ashoka University</b><small>17 Nov 2026</small></figcaption></figure>
         <figure class="slab"><img src="img/iimt.webp" alt="Akshay speaking at IGNITE '26, IIMT" loading="lazy" style="object-position:76% 50%"><figcaption><b>IGNITE '26 · IIMT</b><small>28 Oct 2026</small></figcaption></figure>
         <figure class="slab"><img src="img/knotic.webp" alt="Akshay presenting at KNOTiC AI Frontier" loading="lazy" style="object-position:48% 50%"><figcaption><b>KNOTiC AI Frontier</b><small>24 Oct 2026</small></figcaption></figure>
-        <figure class="slab"><img src="img/thoughtworks.webp" alt="Akshay at the podium at Thoughtworks Gurugram" loading="lazy" style="object-position:50% 45%"><figcaption><b>Thoughtworks Gurugram</b><small>2026</small></figcaption></figure>
+        <figure class="slab"><img src="img/thoughtworks.webp" alt="Akshay at the podium at Google I/O Extended New Delhi, Thoughtworks Gurugram" loading="lazy" style="object-position:50% 45%"><figcaption><b>Google I/O Extended New Delhi</b><small>22 Aug 2026</small></figcaption></figure>
         <figure class="slab"><img src="img/google-g.webp" alt="Akshay at the Google Gurgaon office for GDG DevFest New Delhi" loading="lazy" style="object-position:40% 40%"><figcaption><b>Google Gurgaon · DevFest New Delhi</b><small>16 Oct 2026</small></figcaption></figure>
       </div>
     </div>
@@ -444,8 +444,7 @@ header.top.solid{background:rgba(11,12,22,.82);backdrop-filter:blur(14px);-webki
     <li><time>24 Oct 2026</time><div class="ev"><b>KNOTiC AI Frontier</b><span>Your Agent Passed the Demo. Will It Survive Production?</span></div><span class="tag">Talk</span></li>
     <li><time>16 Oct 2026</time><div class="ev"><b>DevFest New Delhi 2026 · Builder Day, Google Gurgaon</b><span>Vibe Code a Voice Agent That Actually Talks Back · hands-on</span></div><span class="tag">Workshop</span></li>
     <li><time>14 Oct 2026</time><div class="ev"><b>AIvolutions Society, MAIT Rohini</b><span>AI/ML, LLM &amp; RAG for students</span></div><span class="tag">Workshop</span></li>
-    <li><time>22 Aug 2026</time><div class="ev"><b>Thoughtworks Gurugram</b><span>Conference talk on agentic AI, scripted in English, Hindi and Hinglish</span></div><span class="tag">Talk</span></li>
-    <li><time>Aug 2026</time><div class="ev"><b>Google I/O Extended New Delhi</b><span>The Illusion of Agentic AI: What Separates Real Agents from Chatbots in a Trench Coat</span></div><span class="tag">Talk</span></li>
+    <li><time>22 Aug 2026</time><div class="ev"><b>Google I/O Extended New Delhi · Thoughtworks Gurugram</b><span>The Illusion of Agentic AI: What Separates Real Agents from Chatbots in a Trench Coat</span></div><span class="tag">Talk</span></li>
     </ol>
   </div>
 </section>
@@ -684,7 +683,7 @@ const onHdr = () => hdr.classList.toggle('solid', scrollY > 30);
 addEventListener('scroll', onHdr, {passive: true}); onHdr();
 
 /* ---------- ticker ---------- */
-const VENUES = ['Google I/O Extended New Delhi', 'DevFest New Delhi · Google Gurgaon', 'Microsoft Gurugram', 'AIManthan 2.0 · Google Gurgaon', 'Agentic AI Engineering Summit · Casablanca', 'Cloud Community Day Pune', 'Cloud Community Day Ahmedabad', 'GDG DevFest Nagpur', 'Meghmanthan · GDG Cloud New Delhi', 'DevFest Udaipur', 'Ashoka University', 'Thoughtworks Gurugram', 'KNOTiC AI Frontier', 'GDG On Campus IIMT', 'AIvolutions · MAIT Rohini'];
+const VENUES = ['Google I/O Extended New Delhi', 'DevFest New Delhi · Google Gurgaon', 'Microsoft Gurugram', 'AIManthan 2.0 · Google Gurgaon', 'Agentic AI Engineering Summit · Casablanca', 'Cloud Community Day Pune', 'Cloud Community Day Ahmedabad', 'GDG DevFest Nagpur', 'Meghmanthan · GDG Cloud New Delhi', 'DevFest Udaipur', 'Ashoka University', 'KNOTiC AI Frontier', 'GDG On Campus IIMT', 'AIvolutions · MAIT Rohini'];
 const track = $('track');
 [0, 1].forEach(k => VENUES.forEach(v => { const s = document.createElement('span'); s.textContent = v; if (k) s.setAttribute('aria-hidden', 'true'); track.appendChild(s); }));
 
